@@ -3,29 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Elunimy - your personal home for everything worth keeping. Save notes, links, documents and photos, then find any of them later by meaning. Available on iOS and Android.">
-  <meta name="theme-color" content="#0E0E10">
-  <title>Elunimy - Keep and reach everything in one pocket</title>
+  <meta name="description" content="Elunimy - a calorie tracker. Scan a barcode, a nutrition label or your plate. Every number comes from a real source and you can correct any of it at any time. Available on iOS and Android.">
+  <meta name="theme-color" content="#0B0B0C">
+  <title>Elunimy - Keep every meal on one plate</title>
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://join.elunimy.com">
   <meta property="og:title" content="Elunimy">
-  <meta property="og:description" content="Keep and reach everything in one pocket. Available on iOS and Android.">
+  <meta property="og:description" content="Keep every meal on one plate. Available on iOS and Android.">
   <meta property="og:image" content="https://join.elunimy.com/assets/icon.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Elunimy">
-  <meta name="twitter:description" content="Keep and reach everything in one pocket. Available on iOS and Android.">
+  <meta name="twitter:description" content="Keep every meal on one plate. Available on iOS and Android.">
   <meta name="twitter:image" content="https://join.elunimy.com/assets/icon.png">
 
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="canonical" href="https://join.elunimy.com">
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg: #0E0E10;
+      --bg: #0B0B0C;
       --ink: #F3F3F4;
       --muted: #9B9B9F;
       --body: #B6B6BC;
@@ -60,11 +61,9 @@
       align-items: center;
     }
 
-    .icon {
-      width: 104px;
-      height: 104px;
-      border-radius: 24px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--hair);
+    .mark {
+      width: 112px;
+      height: 112px;
       display: block;
     }
 
@@ -145,7 +144,7 @@
 
     @media (max-width: 420px) {
       h1 { font-size: 40px; }
-      .icon { width: 92px; height: 92px; border-radius: 21px; }
+      .mark { width: 96px; height: 96px; }
       .store--apple img { height: 48px; }
       .store--google img { height: 71px; }
     }
@@ -155,14 +154,13 @@
   <a class="support" href="https://legal.elunimy.com/support.html">Support</a>
 
   <main>
-    <img class="icon" src="assets/icon.png" alt="Elunimy app icon" width="104" height="104">
+    <img class="mark" src="assets/plate.png" alt="Elunimy" width="112" height="112">
 
     <h1>Elunimy</h1>
-    <p class="tagline">Keep and reach everything in one pocket</p>
+    <p class="tagline">Keep every meal on one plate</p>
 
     <p class="desc">
-      Your personal home for everything worth keeping - notes, links, documents and photos.
-      Find any of them later by meaning, not just the exact words you remember.
+      Scan a barcode, a nutrition label or your plate. Every number comes from a real source and you can correct any of it at any time.
     </p>
 
     <div class="stores">
